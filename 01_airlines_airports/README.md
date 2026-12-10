@@ -8,11 +8,11 @@
 
 ### Airlines Performance
 
-![Airlines Performance](airlines.webp)
+![Airlines Performance](airlines.png)
 
 ### Airports Performance
 
-![Airports Performance](airports.webp)
+![Airports Performance](airports.png)
 
 ---
 
