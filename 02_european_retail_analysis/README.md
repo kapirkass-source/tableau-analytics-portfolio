@@ -2,7 +2,7 @@
 
 **Tableau | Business Intelligence | Retail Analytics | Order Analysis**
 
-[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/SuperstoreEU_17846528166070/HighLevelDashboardEU)
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/EuropeanRetailSalesOrderPerformance/HighLevelDashboardEU)
 
 ## Dashboard Preview / Визуализация проекта
 
