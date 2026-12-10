@@ -4,6 +4,18 @@
 
 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/FP_Airlines_corrected/Dashboard2)
 
+## Dashboard Preview / Визуализация проекта
+
+### Airlines Performance
+
+![Airlines Performance](airlines.webp)
+
+### Airports Performance
+
+![Airports Performance](airports.webp)
+
+---
+
 ## EN — Project Overview
 
 ### Business Objective
@@ -33,8 +45,6 @@ Analyze airline and airport operational performance, identify flight delay and c
 
 ### Dashboard 1 — Airlines Performance
 
-![Airlines Performance](airlines.webp)
-
 The dashboard provides an overview of airline operational performance, including delay frequency, average delay duration, severe delays, cancellations, airline rankings, and monthly flight volume.
 
 | KPI | Value |
@@ -45,8 +55,6 @@ The dashboard provides an overview of airline operational performance, including
 | Cancellation share | 1.52% |
 
 ### Dashboard 2 — Airports Performance
-
-![Airports Performance](airports.webp)
 
 The dashboard evaluates airport performance, route traffic intensity, delay and cancellation rates across airport traffic groups, and identifies airports exceeding their group performance benchmarks.
 
