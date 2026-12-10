@@ -2,7 +2,7 @@
 
 **Tableau | Business Intelligence | Operational Analytics | Data Quality**
 
-[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/AirlinesAirportsPerformance/Dashboard2)
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/AirlinesAirportsPerformance/Dashboard1)
 
 ## Dashboard Preview / Визуализация проекта
 
@@ -167,7 +167,7 @@ Core KPIs were independently recalculated using Python and compared with Tableau
 
 ### Интерактивный дашборд
 
-[Открыть проект в Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/AirlinesAirportsPerformance/Dashboard2)
+[Открыть проект в Tableau Public](https://public.tableau.com/app/profile/iryna.vodolazska/viz/AirlinesAirportsPerformance/Dashboard1)
 
 ---
 
